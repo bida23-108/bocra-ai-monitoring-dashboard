@@ -1,0 +1,10 @@
+Alert_ID,Exception_ID,Related_Alert_Domain,Related_Period,Recommended_Alert_Treatment,Verification_Required
+ALERT-015,DQ02,Traffic Anomalies,2024-Q2,Retain as provisional anomaly,True
+,DQ04,Traffic Anomalies,2024-Q3 to 2025-Q2,Apply reporting coverage limitation,True
+ALERT-014,DQ01,Traffic Anomalies,2024-Q1,Retain as provisional anomaly,True
+ALERT-014,DQ03,Traffic Anomalies,2024-Q1,Flag incomplete component coverage,True
+,DQ05,Fixed Broadband,2025,Retain HHI discrepancy alert,True
+,DQ06,Mobile Money,2025,Retain pending reconciliation,True
+,DQ07,,,,
+,DQ08,,,,
+,DQ09,,,,

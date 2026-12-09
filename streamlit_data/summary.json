@@ -1,0 +1,12 @@
+{
+    "total_alerts": 19,
+    "total_exceptions": 9,
+    "linked_exceptions": 3,
+    "unlinked_exceptions": 6,
+    "alert_priority_counts": {
+        "Medium": 10,
+        "High": 5,
+        "Low": 3,
+        "Critical": 1
+    }
+}
